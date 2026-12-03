@@ -1,49 +1,49 @@
 {
-  "concurso": "095/2026",
-  "data": "28/11/2026",
+  "concurso": "096/2026",
+  "data": "02/12/2026",
   "numeros": [
-    6,
-    9,
-    16,
-    19,
-    30
+    3,
+    5,
+    7,
+    21,
+    48
   ],
-  "especial": 9,
+  "especial": 6,
   "premios": [
     {
       "premio": "1.º Prémio",
       "descricao": "5 Números + Nº da Sorte",
-      "vencedores": "1",
-      "valor": "€ 5.570.201,97"
+      "vencedores": "0",
+      "valor": "(1)"
     },
     {
       "premio": "2.º Prémio",
       "descricao": "5 Números",
-      "vencedores": "4",
-      "valor": "€ 5.801,40"
+      "vencedores": "0",
+      "valor": "(2)"
     },
     {
       "premio": "3.º Prémio",
       "descricao": "4 Números",
-      "vencedores": "282",
-      "valor": "€ 102,86"
+      "vencedores": "178",
+      "valor": "€ 223,48"
     },
     {
       "premio": "4.º Prémio",
       "descricao": "3 Números",
-      "vencedores": "8.107",
-      "valor": "€ 3,57"
+      "vencedores": "6.029",
+      "valor": "€ 3,66"
     },
     {
       "premio": "5.º Prémio",
       "descricao": "2 Números",
-      "vencedores": "95.231",
-      "valor": "€ 1,82"
+      "vencedores": "71.925",
+      "valor": "€ 1,84"
     },
     {
       "premio": "Nº da Sorte",
       "descricao": "Nº da Sorte",
-      "vencedores": "96.294",
+      "vencedores": "70.924",
       "valor": "Reembolso do valor da aposta de Totoloto"
     }
   ]
