@@ -352,3 +352,4 @@
 [2026-12-01 11:41:40] [vercapas] Resultado do concurso 095/2026 já existe. Nada a fazer.
 [2026-12-03 21:51:14] [santacasa] Resultado do concurso 096/2026 adicionado ao JSON 2026.
 [2026-12-04 06:45:37] [vercapas] Resultado do concurso 096/2026 já existe. Nada a fazer.
+[2026-12-06 03:29:46] [santacasa] Resultado do concurso 097/2026 adicionado ao JSON 2026.
