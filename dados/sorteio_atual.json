@@ -1,14 +1,14 @@
 {
-  "concurso": "097/2026",
-  "data": "05/12/2026",
+  "concurso": "098/2026",
+  "data": "09/12/2026",
   "numeros": [
-    8,
     12,
-    23,
-    25,
-    42
+    18,
+    30,
+    36,
+    44
   ],
-  "especial": 8,
+  "especial": 1,
   "premios": [
     {
       "premio": "1.º Prémio",
@@ -25,25 +25,25 @@
     {
       "premio": "3.º Prémio",
       "descricao": "4 Números",
-      "vencedores": "141",
-      "valor": "€ 356,72"
+      "vencedores": "136",
+      "valor": "€ 309,22"
     },
     {
       "premio": "4.º Prémio",
       "descricao": "3 Números",
-      "vencedores": "6.043",
-      "valor": "€ 4,62"
+      "vencedores": "4.109",
+      "valor": "€ 5,68"
     },
     {
       "premio": "5.º Prémio",
       "descricao": "2 Números",
-      "vencedores": "83.522",
-      "valor": "€ 2,00"
+      "vencedores": "60.278",
+      "valor": "€ 2,32"
     },
     {
       "premio": "Nº da Sorte",
       "descricao": "Nº da Sorte",
-      "vencedores": "99.927",
+      "vencedores": "50.024",
       "valor": "Reembolso do valor da aposta de Totoloto"
     }
   ]
