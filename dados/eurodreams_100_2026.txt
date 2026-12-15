@@ -1,0 +1,13 @@
+Concurso: 100/2026
+Data: 14/12/2026
+Chave: 6 12 16 20 30 37 + 1
+Ordem de saída: 30 37 12 20 6 16 + 1
+----------------------------------------
+Prémios:
+1.º Prémio - 6 Números + 1 Nº de Sonho | PT: 0 | EU: 1 | Valor: € 20.000/mês x 30 anos
+2.º Prémio - 6 Números | PT: 0 | EU: 1 | Valor: € 2.000/mês x 5 anos
+3.º Prémio - 5 Números | PT: 17 | EU: 89 | Valor: € 658,77
+4.º Prémio - 4 Números | PT: 860 | EU: 4.498 | Valor: € 36,54
+5.º Prémio - 3 Números | PT: 12.211 | EU: 64.497 | Valor: € 5,35
+6.º Prémio - 2 Números | PT: 69.743 | EU: 377.029 | Valor: € 2,50
+----------------------------------------
