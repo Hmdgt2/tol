@@ -362,3 +362,4 @@
 [2026-12-15 16:40:27] [vercapas] Resultado do concurso 099/2026 já existe. Nada a fazer.
 [2026-12-17 02:52:23] [santacasa] Resultado do concurso 100/2026 adicionado ao JSON 2026.
 [2026-12-17 14:15:05] [vercapas] Resultado do concurso 100/2026 já existe. Nada a fazer.
+[2026-12-20 01:27:26] [santacasa] Resultado do concurso 101/2026 adicionado ao JSON 2026.
