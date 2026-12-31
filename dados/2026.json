@@ -2653,6 +2653,18 @@
           "valor": "Reembolso do valor da aposta de Totoloto"
         }
       ]
+    },
+    {
+      "concurso": "104/2026",
+      "data": "30/12/2026",
+      "numeros": [
+        4,
+        5,
+        16,
+        17,
+        48
+      ],
+      "especial": 13
     }
   ]
 }
